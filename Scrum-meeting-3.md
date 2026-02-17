@@ -9,6 +9,7 @@ What we have worked on
 - Abdu: Styling the front end, added sample trips page, cleaned up front page
 - Raka: Created Questionnaire, and aligning questionaire value with backend, and creating a prototype questionaire page
 - Muq: Styling front, added questionairre page connection to home page
+
 What are we going to work on for next time
 - Abdu: Planning out questionnaire algorithm
 - Hayden: Create questionnaire UI
