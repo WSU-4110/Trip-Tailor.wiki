@@ -1,6 +1,6 @@
 ## 2/10/2026
 
-### Attendance Hayden, Anderson, Nathaniel
+### Attendance Hayden, Anderson, Nathaniel, Abdu
 
 What we have worked on
 - Hayden: HTML research, started creating questionnaire UI, planning questionnaire UI
