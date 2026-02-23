@@ -1,4 +1,4 @@
-### Scrum Meetings Overview
+# Scrum Meetings Overview
 
 - [Scrum Meeting #1](#scrum-meeting-1)
 - [Scrum Meeting #2](#scrum-meeting-2)
