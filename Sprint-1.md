@@ -12,7 +12,7 @@ This sprint focused on backend foundation, questionnaire alignment, UI prototypi
 
 # Scrum meeting 1 – February 3, 2026
 
-### Attendance
+**Attendance:**
 Abu, Muq, Hayden, Nathaniel, Anderson, Raka
 
 
@@ -52,7 +52,7 @@ Abu, Muq, Hayden, Nathaniel, Anderson, Raka
 
 # Scrum Meeting 2 – February 10, 2026
 
-### Attendance
+**Attendance:**
 Hayden, Anderson, Nathaniel, Abdu
 
 
@@ -99,7 +99,7 @@ Hayden, Anderson, Nathaniel, Abdu
 
 # Scrum Meeting 3 – February 16, 2026
 
-### Attendance
+**Attendance:**
 Hayden, Anderson, Nathaniel, Abdu, Raka
 
 ## Progress Update
