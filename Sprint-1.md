@@ -9,7 +9,7 @@ The primary goal of Sprint 1 was to establish the foundational architecture of T
 
 By the end of Sprint 1, our team aimed to have a functional backend repository connected to a PostgreSQL database, initial API integration pathways in place, and a working front-end prototype capable of collecting user input. This sprint focused on building the structural groundwork necessary for personalized itinerary generation in future sprints.
 
-### Planned Deliverables
+- ### Planned Deliverables
 - Backend database setup
 - API integration
 - Questionnaire prototype
@@ -24,7 +24,7 @@ By the end of Sprint 1, our team aimed to have a functional backend repository c
 Abu, Muq, Hayden, Nathaniel, Anderson, Raka
 
 
-### Initial Task Assignments
+- ### Initial Task Assignments
 
 **General**
 - Find reference for home page
