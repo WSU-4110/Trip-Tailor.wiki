@@ -4,7 +4,7 @@ TripTailor is a personalized travel itinerary generation platform that creates c
 
 
 
-## Project Overview
+### Project Overview
 
 TripTailor allows users to:
 - Answer a guided questionnaire
@@ -16,7 +16,7 @@ The backend leverages structured database design and external APIs to provide in
 
 
 
-## System Architecture
+### System Architecture
 
 **Frontend**
 - HTML/CSS/JavaScript
@@ -34,7 +34,7 @@ The backend leverages structured database design and external APIs to provide in
 
 
 
-## Core Features
+### Core Features
 
 - Questionnaire-driven personalization
 - Rule-based tagging and ranking system
@@ -44,7 +44,7 @@ The backend leverages structured database design and external APIs to provide in
 
 
 
-## Team Members
+### Team Members
 
 - Anderson – Backend architecture & API integration
 - Hayden – Frontend & questionnaire UI
@@ -55,7 +55,7 @@ The backend leverages structured database design and external APIs to provide in
 
 
 
-## Documentation
+### Documentation
 
 - [[Product Backlog]]
 - [[Sprint 1]]
