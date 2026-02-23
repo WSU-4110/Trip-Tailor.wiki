@@ -1,5 +1,12 @@
-This sprint focused on backend foundation, questionnaire alignment, UI prototyping, and authentication setup.
+### Sprint Goal
+The primary goal of Sprint 1 was to establish the foundational architecture of TripTailor. This included designing and implementing the core backend database structure, setting up user authentication, scaffolding API routes, and developing the initial frontend prototype including the questionnaire flow.
 
+By the end of Sprint 1, our team aimed to have a functional backend repository connected to a PostgreSQL database, initial API integration pathways in place, and a working front-end prototype capable of collecting user input. This sprint focused on building the structural groundwork necessary for personalized itinerary generation in future sprints.
+
+### Planned Deliverables
+- Backend database setup
+- API integration
+- Questionnaire prototype
 
 ## Scrum Meetings Overview
 
