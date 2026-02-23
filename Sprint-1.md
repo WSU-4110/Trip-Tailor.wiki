@@ -167,3 +167,26 @@ Hayden, Anderson, Nathaniel, Abdu, Raka
 
 **Raka**
 - Develop more in-depth questionnaire page
+
+# Sprint 1 Retrospective
+
+### What Went Well
+
+- The team successfully established the foundational backend architecture, including database schema design and authentication setup.
+- A structured backend repository was created to organize API routes and database communication.
+- The frontend team developed a functional home page, questionnaire UI prototype, and a sample trips page.
+- Clear task delegation allowed team members to focus on specific areas (backend, UI, authentication), improving individual productivity.
+- Initial alignment began between questionnaire inputs and backend tagging logic to prepare for future personalization features.
+
+### What Could Be Improved
+
+- The frontend and backend systems were developed in parallel but were not integrated during this sprint.
+- Some communication gaps occurred regarding Git and version control workflows, leading to confusion in commit history and branch management.
+- The sprint focused heavily on structure and setup, which delayed visible end-to-end functionality.
+- API integration and live data ingestion were planned but not yet implemented.
+
+### Action Items for Next Sprint
+
+- Integrate frontend questionnaire inputs with backend API endpoints.
+- Begin live API ingestion and database population.
+- Define clear integration milestones to ensure visible system functionality at the end of the next sprint.
