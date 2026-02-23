@@ -1,27 +1,61 @@
-Welcome to the Trip-Tailor wiki!
+# Welcome To The TripTailor Wiki!
 
-Scrum 2/3/2026
+TripTailor is a personalized travel itinerary generation platform that creates curated travel plans based on user preferences, budget, and activity style. The system integrates real-time third-party data sources to deliver relevant and up-to-date recommendations.
 
-meeting note:
 
-Attendance: Abu,Muq,Hayden,nathaniel,anderson,Raka
 
-What is the first tasks that everyone will do for the project.
+## Project Overview
 
-Find reference
- 
-Backend: design backend and call a function name 
+TripTailor allows users to:
+- Answer a guided questionnaire
+- Receive a structured itinerary
+- Explore alternative activity suggestions
+- Customize trips based on preferences
 
-Figma: tool to create the UI/prototype that can be exported to css
+The backend leverages structured database design and external APIs to provide intelligent recommendations.
 
-Raka: learn html, front end concept, start defining the tag and questionnaire
 
-anderson:Tagging and event into database 
 
-Nathaniel: account and login creation
+## System Architecture
 
-hayden: learn html, front end concept
+**Frontend**
+- HTML/CSS/JavaScript
+- UI prototyping and questionnaire flow
 
-muq: make a prototype home page
+**Backend**
+- Flask API
+- PostgreSQL database
+- Multi-schema data organization
+- External API ingestion (Google Places, Yelp)
 
-abdu: UI creation
+**Infrastructure**
+- Local PostgreSQL (development)
+- Planned hosted database deployment
+
+
+
+## Core Features
+
+- Questionnaire-driven personalization
+- Rule-based tagging and ranking system
+- Multi-provider data ingestion
+- Alternative activity suggestion engine
+- Secure user authentication
+
+
+
+## Team Members
+
+- Anderson – Backend architecture & API integration
+- Hayden – Frontend & questionnaire UI
+- Nathaniel – Authentication & user database
+- Abdu – UI/Styling
+- Raka – Questionnaire logic & integration
+- Muq – Frontend prototyping
+
+
+
+## Documentation
+
+- [[Product Backlog]]
+- [[Sprint 1]]
