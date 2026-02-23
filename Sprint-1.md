@@ -16,7 +16,7 @@ This sprint focused on backend foundation, questionnaire alignment, UI prototypi
 Abu, Muq, Hayden, Nathaniel, Anderson, Raka
 
 
-## Initial Task Assignments
+### Initial Task Assignments
 
 **General**
 - Find reference for home page
@@ -56,7 +56,7 @@ Abu, Muq, Hayden, Nathaniel, Anderson, Raka
 Hayden, Anderson, Nathaniel, Abdu
 
 
-## Progress Update
+### Progress Update
 
 **Hayden**
 - Conducted HTML research
@@ -78,7 +78,7 @@ Hayden, Anderson, Nathaniel, Abdu
 - Cleaned up front page layout
 
 
-## Next Steps
+### Next Steps
 
 **Abdu**
 - Plan questionnaire algorithm
@@ -102,7 +102,7 @@ Hayden, Anderson, Nathaniel, Abdu
 **Attendance:**
 Hayden, Anderson, Nathaniel, Abdu, Raka
 
-## Progress Update
+### Progress Update
 
 **Hayden**
 - Continued HTML research
@@ -132,7 +132,7 @@ Hayden, Anderson, Nathaniel, Abdu, Raka
 - Styled front end
 - Connected questionnaire page to home page
 
-## Next Steps
+### Next Steps
 
 **Abdu**
 - Plan questionnaire algorithm
