@@ -3,14 +3,15 @@ This sprint focused on backend foundation, questionnaire alignment, UI prototypi
 
 ## Scrum Meetings Overview
 
-- [Scrum Meeting #1](#scrum-Meeting-1--february-3-2026)
-- [Scrum Meeting #2](#scrum-Meeting-2--february-10-2026)
-- [Scrum Meeting #3](#scrum-Meeting-3--february-16-2026)
+- [Scrum Meeting #1](#scrum-meeting-1)
+- [Scrum Meeting #2](#scrum-meeting-2)
+- [Scrum Meeting #3](#scrum-meeting-3)
 
 
 
+# Scrum Meeting 1
 
-# Scrum meeting 1 – February 3, 2026
+*February 3, 2026*
 
 **Attendance:**
 Abu, Muq, Hayden, Nathaniel, Anderson, Raka
@@ -50,7 +51,9 @@ Abu, Muq, Hayden, Nathaniel, Anderson, Raka
 ---
 
 
-# Scrum Meeting 2 – February 10, 2026
+# Scrum Meeting 2
+
+*February 10, 2026*
 
 **Attendance:**
 Hayden, Anderson, Nathaniel, Abdu
@@ -97,10 +100,13 @@ Hayden, Anderson, Nathaniel, Abdu
 ---
 
 
-# Scrum Meeting 3 – February 16, 2026
+# Scrum Meeting 3
+
+*February 16, 2026*
 
 **Attendance:**
 Hayden, Anderson, Nathaniel, Abdu, Raka
+
 
 ### Progress Update
 
@@ -131,6 +137,7 @@ Hayden, Anderson, Nathaniel, Abdu, Raka
 **Muq**
 - Styled front end
 - Connected questionnaire page to home page
+
 
 ### Next Steps
 
