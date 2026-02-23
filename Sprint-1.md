@@ -1,3 +1,9 @@
+### Scrum Meetings Overview
+
+- [Scrum Meeting #1](#scrum-meeting-1)
+- [Scrum Meeting #2](#scrum-meeting-2)
+- [Scrum Meeting #3](#scrum-meeting-3)
+
 ### Sprint Goal
 The primary goal of Sprint 1 was to establish the foundational architecture of TripTailor. This included designing and implementing the core backend database structure, setting up user authentication, scaffolding API routes, and developing the initial frontend prototype including the questionnaire flow.
 
@@ -7,12 +13,6 @@ By the end of Sprint 1, our team aimed to have a functional backend repository c
 - Backend database setup
 - API integration
 - Questionnaire prototype
-
-## Scrum Meetings Overview
-
-- [Scrum Meeting #1](#scrum-meeting-1)
-- [Scrum Meeting #2](#scrum-meeting-2)
-- [Scrum Meeting #3](#scrum-meeting-3)
 
 
 
