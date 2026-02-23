@@ -9,7 +9,7 @@ This sprint focused on backend foundation, questionnaire alignment, UI prototypi
 - [Scrum Meeting 2 – February 10, 2026](#scrum-Meeting-2--february-10-2026)
 - [Scrum Meeting 3 – February 16, 2026](#scrum-Meeting-3--february-16-2026)
 
----
+
 
 
 # Scrum meeting 1 – February 3, 2026
