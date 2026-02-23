@@ -1,5 +1,3 @@
-# Sprint 1
-
 This sprint focused on backend foundation, questionnaire alignment, UI prototyping, and authentication setup.
 
 
