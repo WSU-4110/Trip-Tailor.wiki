@@ -4,7 +4,7 @@
 - [Scrum Meeting #2](#scrum-meeting-2)
 - [Scrum Meeting #3](#scrum-meeting-3)
 
-### Sprint Goal
+### - Sprint Goal
 The primary goal of Sprint 1 was to establish the foundational architecture of TripTailor. This included designing and implementing the core backend database structure, setting up user authentication, scaffolding API routes, and developing the initial frontend prototype including the questionnaire flow.
 
 By the end of Sprint 1, our team aimed to have a functional backend repository connected to a PostgreSQL database, initial API integration pathways in place, and a working front-end prototype capable of collecting user input. This sprint focused on building the structural groundwork necessary for personalized itinerary generation in future sprints.
@@ -24,7 +24,7 @@ By the end of Sprint 1, our team aimed to have a functional backend repository c
 Abu, Muq, Hayden, Nathaniel, Anderson, Raka
 
 
-- ### Initial Task Assignments
+### - Initial Task Assignments
 
 **General**
 - Find reference for home page
@@ -32,7 +32,7 @@ Abu, Muq, Hayden, Nathaniel, Anderson, Raka
 - Consider using Figma for UI prototyping and CSS export
 
 
-### Individual Responsibilities
+### - Individual Responsibilities
 
 **Raka**
 - Learn HTML and front-end concepts
@@ -66,7 +66,7 @@ Abu, Muq, Hayden, Nathaniel, Anderson, Raka
 Hayden, Anderson, Nathaniel, Abdu
 
 
-### Progress Update
+### - Progress Update
 
 **Hayden**
 - Conducted HTML research
@@ -88,7 +88,7 @@ Hayden, Anderson, Nathaniel, Abdu
 - Cleaned up front page layout
 
 
-### Next Steps
+### - Next Steps
 
 **Abdu**
 - Plan questionnaire algorithm
@@ -115,7 +115,7 @@ Hayden, Anderson, Nathaniel, Abdu
 Hayden, Anderson, Nathaniel, Abdu, Raka
 
 
-### Progress Update
+### - Progress Update
 
 **Hayden**
 - Continued HTML research
@@ -146,7 +146,7 @@ Hayden, Anderson, Nathaniel, Abdu, Raka
 - Connected questionnaire page to home page
 
 
-### Next Steps
+### - Next Steps
 
 **Abdu**
 - Plan questionnaire algorithm
@@ -170,7 +170,7 @@ Hayden, Anderson, Nathaniel, Abdu, Raka
 
 # Sprint 1 Retrospective
 
-### What Went Well
+### - What Went Well
 
 - The team successfully established the foundational backend architecture, including database schema design and authentication setup.
 - A structured backend repository was created to organize API routes and database communication.
@@ -178,14 +178,14 @@ Hayden, Anderson, Nathaniel, Abdu, Raka
 - Clear task delegation allowed team members to focus on specific areas (backend, UI, authentication), improving individual productivity.
 - Initial alignment began between questionnaire inputs and backend tagging logic to prepare for future personalization features.
 
-### What Could Be Improved
+### - What Could Be Improved
 
 - The frontend and backend systems were developed in parallel but were not integrated during this sprint.
 - Some communication gaps occurred regarding Git and version control workflows, leading to confusion in commit history and branch management.
 - The sprint focused heavily on structure and setup, which delayed visible end-to-end functionality.
 - API integration and live data ingestion were planned but not yet implemented.
 
-### Action Items for Next Sprint
+### - Action Items for Next Sprint
 
 - Integrate frontend questionnaire inputs with backend API endpoints.
 - Begin live API ingestion and database population.
