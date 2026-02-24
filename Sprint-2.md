@@ -3,7 +3,7 @@
 *February 24, 2026*
 
 **Attendance:**
-Hayden, Anderson, Raka
+Hayden, Anderson, Raka, Nathaniel
 
 
 ### - Initial Task Assignments
@@ -26,6 +26,8 @@ Hayden, Anderson, Raka
 
 **Nathaniel**
 - Account and login creation
+- Storing login credentials
+- Implement logout button 
 
 **Hayden**
 - Learn HTML and front-end concepts
