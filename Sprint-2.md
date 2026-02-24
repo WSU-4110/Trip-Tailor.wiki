@@ -21,7 +21,7 @@ Hayden, Anderson, Raka
 - 
 
 **Anderson**
-- 
+- Backend
 - 
 
 **Nathaniel**
@@ -31,7 +31,7 @@ Hayden, Anderson, Raka
 - Learn HTML and front-end concepts
 
 **Muq**
-- 
+- Front end
 
 **Abdu**
-- 
+- Front end
