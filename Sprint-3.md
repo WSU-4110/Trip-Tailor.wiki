@@ -20,3 +20,26 @@ Anderson: Fine tuning the generated event.
 Hayden: fixing the front end
 Nathaniel: adding logout button to the front end (functional logout)
 Raka Farhan: logout button UI, and fine tuning the UI
+
+
+4/7/2026 Scrum
+Attendance
+Hayden 
+Nathaniel
+Anderson 
+Raka 
+Muq
+
+Review, work done: 
+Nathaniel: implemented redirection, establish logic for redirection and sign in
+Anderson: finish and edit your trips page
+Hayden: Establish logic for trips editing
+Raka: Fixing a way to login so i can see the demo, and figuring out questionnaire UI
+Muq: Suggest UI changes
+
+To Do:
+Nathaniel: password reset page
+Anderson: drag to re-order activity UI interaction/fix recommendation on edit trips page
+Muq: helping finishing the UI
+Hayden: Code review 
+Raka: polishing UI
