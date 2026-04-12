@@ -1,5 +1,3 @@
-# Product Backlog
-
 The TripTailor product backlog is managed through GitHub Issues.
 
 All features, bugs, and tasks were tracked, prioritized, and updated throughout each sprint.
