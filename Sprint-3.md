@@ -1,5 +1,3 @@
-# Sprint 3
-
 - [Sprint Planning](#sprint-planning)
 - [Scrum Meeting #1](#scrum-meeting-1)
 - [Scrum Meeting #2](#scrum-meeting-2)
